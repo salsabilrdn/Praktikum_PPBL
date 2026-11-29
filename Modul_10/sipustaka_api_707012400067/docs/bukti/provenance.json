@@ -1,0 +1,307 @@
+{
+  "source": "Native Postman desktop Collection Runner responses",
+  "collection": "SiPustaka 707012400067 Final Modul 10",
+  "requests": 36,
+  "passed": 38,
+  "failed": 0,
+  "errors": 0,
+  "duration_ms": 24374,
+  "screenshots": [
+    {
+      "file": "00-ringkasan-runner.png",
+      "sha256": "e0f5a5c5bcef764dfb18bbeac98f5e9f8a7f4ab3c17d4bf9ad0b6ab5b6839a80",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "01.png",
+      "sha256": "d3c62232b6b3d526a6cd391143058f5109ec1eb580ba1a8d748b1c33d3f6a947",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "02.png",
+      "sha256": "ccf087f106a7f595ce44c6de842e8fce9634054469f1753ab1397686ae489ab0",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "03.png",
+      "sha256": "5636d49ba6356fd9c76419c541b1e1c21f67ddc87eb53d53bfc98c1f5f155913",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "04.png",
+      "sha256": "96c5f57c1e8f786b682fa20f30a00dbbfc196a08e617d5382cf531be947eef59",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "05.png",
+      "sha256": "0ec326e04263cfdef7a6f0f119ab3254f68631d7614cc4c03f28249efc211ebc",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "06.png",
+      "sha256": "1cfb5b69ccc807a1e72272e138310e5fc61ff1ffad1df8e48509ce8a65c42c75",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "07.png",
+      "sha256": "9c57690d321d4bb510fd0373c9e712a2d950a1f0a02b02ac87c81cdbe4bf9432",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "08.png",
+      "sha256": "2ec0ca718571c1b9ca1f8ca48ab6e0b25e7391fd262b5f310241fa8da80addd4",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "09.png",
+      "sha256": "76fb1aaeef5e79f93a53a9b686c208c40105f32cbf0317ccc44e20e18c155eec",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "10.png",
+      "sha256": "859d8b85d1f404a9b31ca9aa7385484b3570e8f1c346f601a02cf9e97cbbaafb",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "11.png",
+      "sha256": "01c18e46264a09cb0556c878e9b487b09d2f37b643df16e7acfaed09e0e4d591",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "12.png",
+      "sha256": "899afc89ac555159270c71278b27274dd5d3018604e8af862b041159bf03b0cf",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "13.png",
+      "sha256": "5866dd62212967836b8473f17076d17019a4ffed6d4d92edc4ff0fb2217c3809",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "14.png",
+      "sha256": "80c6dcd8a47cfb6d4a2ee39baa509b4767a8edb6166d23505def7258c56e23d2",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "15.png",
+      "sha256": "afe5ca3b0af80406a0aa688ca56c3aa9072dbb6fad096eb47047357429fe3d5a",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "16.png",
+      "sha256": "ea7246e83a62a9830ba94dc23dbd8978e2e4a468e1e456560d5b9b665f112b1d",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "17.png",
+      "sha256": "71c7e11e78171597024a31b4a39d2f218fd8442ad9c4922eaff8920326637068",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "18.png",
+      "sha256": "3481b0b74d24f19b380b6bf39960b071e8e82c54f24bb603c6c74d69f02cac7a",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "19.png",
+      "sha256": "c8cba8c70d7b1865df13350fdde7e9f678acfeed6139beb198145aa968527952",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "20.png",
+      "sha256": "5653d70e9c39cac34ead20664d85ca06543d5a5aee55ed39de0ac4df3409c528",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "21.png",
+      "sha256": "8b97b311fb918c07a21be0d67480df0f8dff90de56d34dc615317a380b02b9e7",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "22.png",
+      "sha256": "7a01b5022747f05a318d035ff4f8378d081fbb55059809da2b0b1f260bd148b4",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "23.png",
+      "sha256": "d0042af3e1bd0ee9c5df3e9825d140a6d76eff2041d00d106e2efb5feef17ae5",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "24.png",
+      "sha256": "0941aca6888de894eb3567ffee72fdec69dbd0647e6018dc0556fef694b21d07",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "25.png",
+      "sha256": "7e21b8ab44566876637698c1ec7db658926adc76576e744ee6c85eb1024fc499",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "26.png",
+      "sha256": "2a8c1d0a55fe5e339e986688562b18ee91ba1f176e8ea538c53f5529544fc47a",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "27.png",
+      "sha256": "a7679d07ee70e9bb73432ca60fc21b8a46e5c30dd2b61d432530e0fa11694317",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "28.png",
+      "sha256": "eb718f9c8d69be1fb94abd95489e829553c8e94bc25fe04ecd7a5f5a16c66b8f",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "29.png",
+      "sha256": "ae2ae2c8db12027188f25ed4981a4b006e41badf86bc92341bd13857d2824748",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "30.png",
+      "sha256": "4d648f445189a73913a5e6d82d218ebe995cc7085a5dcbbbf6be2beb2aaa67f8",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "31.png",
+      "sha256": "96e4b53599f195844a25d668460faca2225bf0d63eb1b88d4eea6621aedaed57",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "32.png",
+      "sha256": "0c7584d8f15fdc8a3ecb5abca0088f108de293c98c595e97859dec64e9789b9b",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "33.png",
+      "sha256": "977aaccfe32e187efac0f4b988189c8738764dda48cb6225d013655f384fe7dd",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "34.png",
+      "sha256": "c007fcf5bc23fbf06007ebdfdfc9f3c122b5d32fcf4a41be160c8c952819707b",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "35.png",
+      "sha256": "1e6eed5e91dd306a561c8609c372481616affb3da66e0b07d197521202992227",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "file": "36.png",
+      "sha256": "abc56e826c091641fd73e2ceee1b489b6c49fdc7d5615bf160571933895083a8",
+      "pixels": [
+        1280,
+        720
+      ]
+    }
+  ]
+}

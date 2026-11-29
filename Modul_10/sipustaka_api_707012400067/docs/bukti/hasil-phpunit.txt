@@ -1,0 +1,11 @@
+
+   PASS  Tests\Feature\SiPustakaApiTest
+  ✓ register login and logout revoke the token                                                                   1.53s  
+  ✓ books are public and mutations require a token                                                               0.07s  
+  ✓ cover upload replace and delete clean private storage                                                        0.19s  
+  ✓ form requests reject empty invalid and oversized input                                                       0.08s  
+  ✓ loan crud and foreign ownership are enforced                                                                 0.09s  
+
+  Tests:    5 passed (62 assertions)
+  Duration: 2.34s
+

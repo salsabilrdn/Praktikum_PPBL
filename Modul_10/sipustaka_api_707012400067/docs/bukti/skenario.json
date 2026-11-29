@@ -1,0 +1,326 @@
+[
+  {
+    "no": 1,
+    "name": "01 Katalog buku publik tanpa login",
+    "label": "Katalog buku publik tanpa login",
+    "method": "GET",
+    "path": "/books",
+    "status": 200,
+    "screenshot": "01.png"
+  },
+  {
+    "no": 2,
+    "name": "02 Tambah buku tanpa token ditolak",
+    "label": "Tambah buku tanpa token ditolak",
+    "method": "POST",
+    "path": "/books",
+    "status": 401,
+    "screenshot": "02.png"
+  },
+  {
+    "no": 3,
+    "name": "03 Register Salsabila Rahmadina",
+    "label": "Register Salsabila Rahmadina",
+    "method": "POST",
+    "path": "/auth/register",
+    "status": 201,
+    "screenshot": "03.png"
+  },
+  {
+    "no": 4,
+    "name": "04 Register Budi",
+    "label": "Register Budi",
+    "method": "POST",
+    "path": "/auth/register",
+    "status": 201,
+    "screenshot": "04.png"
+  },
+  {
+    "no": 5,
+    "name": "05 Login password salah",
+    "label": "Login password salah",
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 401,
+    "screenshot": "05.png"
+  },
+  {
+    "no": 6,
+    "name": "06 Login Salsabila mendapatkan token",
+    "label": "Login Salsabila mendapatkan token",
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 200,
+    "screenshot": "06.png"
+  },
+  {
+    "no": 7,
+    "name": "07 Profil pengguna login",
+    "label": "Profil pengguna login",
+    "method": "GET",
+    "path": "/auth/me",
+    "status": 200,
+    "screenshot": "07.png"
+  },
+  {
+    "no": 8,
+    "name": "08 Tambah buku dengan sampul jpg",
+    "label": "Tambah buku dengan sampul jpg",
+    "method": "POST",
+    "path": "/books",
+    "status": 201,
+    "screenshot": "08.png"
+  },
+  {
+    "no": 9,
+    "name": "09 Lihat daftar buku publik",
+    "label": "Lihat daftar buku publik",
+    "method": "GET",
+    "path": "/books",
+    "status": 200,
+    "screenshot": "09.png"
+  },
+  {
+    "no": 10,
+    "name": "10 Lihat detail buku publik",
+    "label": "Lihat detail buku publik",
+    "method": "GET",
+    "path": "/books/{{book_id}}",
+    "status": 200,
+    "screenshot": "10.png"
+  },
+  {
+    "no": 11,
+    "name": "11 Buka sampul publik tanpa token",
+    "label": "Buka sampul publik tanpa token",
+    "method": "GET",
+    "path": "/books/{{book_id}}/cover",
+    "status": 200,
+    "screenshot": "11.png"
+  },
+  {
+    "no": 12,
+    "name": "12 Validasi data buku kosong",
+    "label": "Validasi data buku kosong",
+    "method": "POST",
+    "path": "/books",
+    "status": 422,
+    "screenshot": "12.png"
+  },
+  {
+    "no": 13,
+    "name": "13 Validasi stok berupa huruf",
+    "label": "Validasi stok berupa huruf",
+    "method": "POST",
+    "path": "/books",
+    "status": 422,
+    "screenshot": "13.png"
+  },
+  {
+    "no": 14,
+    "name": "14 Tolak sampul lebih dari 2 MB",
+    "label": "Tolak sampul lebih dari 2 MB",
+    "method": "POST",
+    "path": "/books",
+    "status": 422,
+    "screenshot": "14.png"
+  },
+  {
+    "no": 15,
+    "name": "15 Tolak sampul format txt",
+    "label": "Tolak sampul format txt",
+    "method": "POST",
+    "path": "/books",
+    "status": 422,
+    "screenshot": "15.png"
+  },
+  {
+    "no": 16,
+    "name": "16 Ubah buku dan ganti sampul",
+    "label": "Ubah buku dan ganti sampul",
+    "method": "POST",
+    "path": "/books/{{book_id}}",
+    "status": 200,
+    "screenshot": "16.png"
+  },
+  {
+    "no": 17,
+    "name": "17 Buka sampul pengganti",
+    "label": "Buka sampul pengganti",
+    "method": "GET",
+    "path": "/books/{{book_id}}/cover",
+    "status": 200,
+    "screenshot": "17.png"
+  },
+  {
+    "no": 18,
+    "name": "18 Tambah buku tanpa sampul opsional",
+    "label": "Tambah buku tanpa sampul opsional",
+    "method": "POST",
+    "path": "/books",
+    "status": 201,
+    "screenshot": "18.png"
+  },
+  {
+    "no": 19,
+    "name": "19 Sampul tidak ada mengembalikan 404",
+    "label": "Sampul tidak ada mengembalikan 404",
+    "method": "GET",
+    "path": "/books/{{book_no_cover_id}}/cover",
+    "status": 404,
+    "screenshot": "19.png"
+  },
+  {
+    "no": 20,
+    "name": "20 Peminjaman tanpa token ditolak",
+    "label": "Peminjaman tanpa token ditolak",
+    "method": "GET",
+    "path": "/loans",
+    "status": 401,
+    "screenshot": "20.png"
+  },
+  {
+    "no": 21,
+    "name": "21 Buat peminjaman milik Salsabila",
+    "label": "Buat peminjaman milik Salsabila",
+    "method": "POST",
+    "path": "/loans",
+    "status": 201,
+    "screenshot": "21.png"
+  },
+  {
+    "no": 22,
+    "name": "22 Lihat daftar peminjaman sendiri",
+    "label": "Lihat daftar peminjaman sendiri",
+    "method": "GET",
+    "path": "/loans",
+    "status": 200,
+    "screenshot": "22.png"
+  },
+  {
+    "no": 23,
+    "name": "23 Lihat detail peminjaman sendiri",
+    "label": "Lihat detail peminjaman sendiri",
+    "method": "GET",
+    "path": "/loans/{{loan_id}}",
+    "status": 200,
+    "screenshot": "23.png"
+  },
+  {
+    "no": 24,
+    "name": "24 Validasi relasi buku tidak ditemukan",
+    "label": "Validasi relasi buku tidak ditemukan",
+    "method": "POST",
+    "path": "/loans",
+    "status": 422,
+    "screenshot": "24.png"
+  },
+  {
+    "no": 25,
+    "name": "25 Validasi status peminjaman salah",
+    "label": "Validasi status peminjaman salah",
+    "method": "PATCH",
+    "path": "/loans/{{loan_id}}",
+    "status": 422,
+    "screenshot": "25.png"
+  },
+  {
+    "no": 26,
+    "name": "26 Login Budi untuk uji kepemilikan",
+    "label": "Login Budi untuk uji kepemilikan",
+    "method": "POST",
+    "path": "/auth/login",
+    "status": 200,
+    "screenshot": "26.png"
+  },
+  {
+    "no": 27,
+    "name": "27 Budi dilarang mengubah pinjaman Salsabila",
+    "label": "Budi dilarang mengubah pinjaman Salsabila",
+    "method": "PATCH",
+    "path": "/loans/{{loan_id}}",
+    "status": 403,
+    "screenshot": "27.png"
+  },
+  {
+    "no": 28,
+    "name": "28 Budi dilarang menghapus pinjaman Salsabila",
+    "label": "Budi dilarang menghapus pinjaman Salsabila",
+    "method": "DELETE",
+    "path": "/loans/{{loan_id}}",
+    "status": 403,
+    "screenshot": "28.png"
+  },
+  {
+    "no": 29,
+    "name": "29 Pemilik mengembalikan buku",
+    "label": "Pemilik mengembalikan buku",
+    "method": "PATCH",
+    "path": "/loans/{{loan_id}}",
+    "status": 200,
+    "screenshot": "29.png"
+  },
+  {
+    "no": 30,
+    "name": "30 Pemilik menghapus peminjaman",
+    "label": "Pemilik menghapus peminjaman",
+    "method": "DELETE",
+    "path": "/loans/{{loan_id}}",
+    "status": 200,
+    "screenshot": "30.png"
+  },
+  {
+    "no": 31,
+    "name": "31 Hapus buku beserta sampul",
+    "label": "Hapus buku beserta sampul",
+    "method": "DELETE",
+    "path": "/books/{{book_id}}",
+    "status": 200,
+    "screenshot": "31.png"
+  },
+  {
+    "no": 32,
+    "name": "32 Sampul buku terhapus tidak dapat dibuka",
+    "label": "Sampul buku terhapus tidak dapat dibuka",
+    "method": "GET",
+    "path": "/books/{{book_id}}/cover",
+    "status": 404,
+    "screenshot": "32.png"
+  },
+  {
+    "no": 33,
+    "name": "33 Hapus buku tanpa sampul",
+    "label": "Hapus buku tanpa sampul",
+    "method": "DELETE",
+    "path": "/books/{{book_no_cover_id}}",
+    "status": 200,
+    "screenshot": "33.png"
+  },
+  {
+    "no": 34,
+    "name": "34 Logout Salsabila mencabut token",
+    "label": "Logout Salsabila mencabut token",
+    "method": "POST",
+    "path": "/auth/logout",
+    "status": 200,
+    "screenshot": "34.png"
+  },
+  {
+    "no": 35,
+    "name": "35 Token setelah logout ditolak",
+    "label": "Token setelah logout ditolak",
+    "method": "GET",
+    "path": "/auth/me",
+    "status": 401,
+    "screenshot": "35.png"
+  },
+  {
+    "no": 36,
+    "name": "36 Logout Budi",
+    "label": "Logout Budi",
+    "method": "POST",
+    "path": "/auth/logout",
+    "status": 200,
+    "screenshot": "36.png"
+  }
+]
