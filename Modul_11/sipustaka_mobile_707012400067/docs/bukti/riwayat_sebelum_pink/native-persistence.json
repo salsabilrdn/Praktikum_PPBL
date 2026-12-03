@@ -1,0 +1,23 @@
+{
+  "application_id": "com.salsabila.sipustaka_mobile_707012400067",
+  "mode": "production release AOT",
+  "apk_sha256": "7fe4da375898fd80331182fd16e561e0eaf7bc59347702f3feab7b98ef5705ca",
+  "stages": [
+    {
+      "stage": "sebelum-tutup",
+      "time_utc": "2026-11-30T23:33:25.643750+00:00",
+      "identity": "Andi Pratama",
+      "ui_identity_verified": true,
+      "screenshot": "native-sebelum-tutup.png",
+      "sha256": "4c2510e600dfeaf7ecb1e01775262f69bbcd0620d9bc663df1f7dc0c3762410c"
+    },
+    {
+      "stage": "sesudah-buka-kembali",
+      "time_utc": "2026-11-30T23:33:32.836317+00:00",
+      "identity": "Andi Pratama",
+      "ui_identity_verified": true,
+      "screenshot": "native-sesudah-buka-kembali.png",
+      "sha256": "4c2510e600dfeaf7ecb1e01775262f69bbcd0620d9bc663df1f7dc0c3762410c"
+    }
+  ]
+}

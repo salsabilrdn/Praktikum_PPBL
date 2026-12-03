@@ -1,0 +1,23 @@
+{
+  "application_id": "id.ac.telkom.ppbl.mobile11",
+  "mode": "production release AOT",
+  "apk_sha256": "bcd6efb6735a5d8fa22679ed08bb4caf6735c0c53f5e85a1e4c4543c6f1715ca",
+  "stages": [
+    {
+      "stage": "sebelum-tutup",
+      "time_utc": "2026-11-30T23:32:26.041910+00:00",
+      "identity": "Andi Pratama",
+      "ui_identity_verified": true,
+      "screenshot": "native-sebelum-tutup.png",
+      "sha256": "1233f17da460a87587754333eb3c6a68134e5567aac7ddb05a6a73bc0481d4db"
+    },
+    {
+      "stage": "sesudah-buka-kembali",
+      "time_utc": "2026-11-30T23:32:34.049896+00:00",
+      "identity": "Andi Pratama",
+      "ui_identity_verified": true,
+      "screenshot": "native-sesudah-buka-kembali.png",
+      "sha256": "1233f17da460a87587754333eb3c6a68134e5567aac7ddb05a6a73bc0481d4db"
+    }
+  ]
+}

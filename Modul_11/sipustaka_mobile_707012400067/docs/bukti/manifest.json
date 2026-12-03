@@ -1,0 +1,535 @@
+{
+  "project": "SiPustaka",
+  "status": "passed",
+  "cases": [
+    {
+      "title": "Katalog dan detail buku bagi tamu",
+      "action": "Buka katalog dan salah satu buku tanpa login.",
+      "endpoint": "GET /api/books dan GET /api/books/{id}",
+      "result": "Daftar dan detail dapat dibaca; tombol ubah, hapus, dan peminjaman tidak ditampilkan.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\00-katalog-tamu.png",
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\01-detail-tamu.png"
+      ],
+      "caption": "Katalog dan detail buku bagi tamu"
+    },
+    {
+      "title": "Registrasi pengguna baru",
+      "action": "Isi nama, email unik, dan password kemudian kirim form registrasi.",
+      "endpoint": "POST /api/auth/register",
+      "result": "Laravel mengembalikan 201 dan aplikasi kembali ke halaman login.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\02-form-registrasi.png",
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\03-registrasi-201.png"
+      ],
+      "caption": "Registrasi pengguna baru"
+    },
+    {
+      "title": "Registrasi dengan email duplikat",
+      "action": "Kirim registrasi kedua menggunakan email akun yang sama.",
+      "endpoint": "POST /api/auth/register",
+      "result": "Aturan unique pada API SiPustaka mengembalikan HTTP 422 dan pesan validasi.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\04-email-duplikat-422.png"
+      ],
+      "caption": "Registrasi dengan email duplikat"
+    },
+    {
+      "title": "Login dengan password salah",
+      "action": "Masukkan email terdaftar dan password yang salah.",
+      "endpoint": "POST /api/auth/login",
+      "result": "HTTP 401 diteruskan menjadi pesan kesalahan pada aplikasi.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\05-login-gagal-401.png"
+      ],
+      "caption": "Login dengan password salah"
+    },
+    {
+      "title": "Login berhasil",
+      "action": "Masukkan email dan password yang benar.",
+      "endpoint": "POST /api/auth/login",
+      "result": "Token disimpan dan tombol pengelolaan buku tersedia.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\06-login-berhasil.png"
+      ],
+      "caption": "Login berhasil"
+    },
+    {
+      "title": "Validasi data buku kosong pada server",
+      "action": "Kirim form tambah buku yang kosong.",
+      "endpoint": "POST /api/books",
+      "result": "Laravel mengembalikan HTTP 422; pesan field tampil melalui SnackBar.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\07-form-buku.png",
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\08-validasi-buku-422.png"
+      ],
+      "caption": "Validasi data buku kosong pada server"
+    },
+    {
+      "title": "Penolakan sampul lebih dari dua MB",
+      "action": "Pilih fixture berukuran 2097153 byte.",
+      "endpoint": "Tidak ada request",
+      "result": "Aplikasi menolak sebelum upload dan menampilkan Ukuran sampul maksimal 2 MB.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\09-sampul-terlalu-besar.png"
+      ],
+      "caption": "Penolakan sampul lebih dari dua MB"
+    },
+    {
+      "title": "Penolakan format sampul pada client dan server",
+      "action": "Pilih file txt, lalu periksa penolakan Laravel terhadap bytes file txt melalui Cubit.",
+      "endpoint": "Pemeriksaan lokal dan POST /api/books",
+      "result": "Pemeriksaan lokal menolak ekstensi; request langsung melalui Cubit juga memperoleh HTTP 422 dari Laravel.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\10-format-sampul-salah.png",
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\10b-validasi-sampul-laravel-422.png"
+      ],
+      "caption": "Penolakan format sampul pada client dan server"
+    },
+    {
+      "title": "Tambah buku dengan sampul",
+      "action": "Lengkapi form, pilih JPEG valid, periksa pratinjau, lalu simpan.",
+      "endpoint": "POST /api/books multipart/form-data",
+      "result": "Respons 201 diterima dan buku baru tampil pada katalog.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\11-pratinjau-sampul.png",
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\12-buku-ditambahkan.png"
+      ],
+      "caption": "Tambah buku dengan sampul"
+    },
+    {
+      "title": "Membaca detail dan sampul dari server",
+      "action": "Buka detail buku yang baru dibuat dan akses endpoint sampul.",
+      "endpoint": "GET /api/books/{id}/cover",
+      "result": "Respons 200 diterima; bytes sampul yang dibaca cocok dengan fixture yang diunggah.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\13-detail-sampul.png"
+      ],
+      "caption": "Membaca detail dan sampul dari server"
+    },
+    {
+      "title": "Ubah buku dan ganti sampul",
+      "action": "Ubah judul dan stok menjadi 12, pilih sampul pengganti, lalu simpan.",
+      "endpoint": "POST /api/books/{id} dengan _method=PATCH",
+      "result": "Data dan sampul berubah; endpoint sampul mengembalikan bytes gambar pengganti.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\14-ubah-buku-sampul.png",
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\15-buku-diubah.png"
+      ],
+      "caption": "Ubah buku dan ganti sampul"
+    },
+    {
+      "title": "Menambah peminjaman buku",
+      "action": "Pilih Pinjam Buku, periksa tanggal, dan konfirmasi peminjaman.",
+      "endpoint": "POST /api/loans",
+      "result": "Peminjaman baru tersimpan dengan respons 201 dan status awal Dipinjam.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\16-form-peminjaman.png",
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\17-peminjaman-201.png"
+      ],
+      "caption": "Menambah peminjaman buku"
+    },
+    {
+      "title": "Melihat peminjaman sendiri",
+      "action": "Buka halaman Peminjaman setelah login.",
+      "endpoint": "GET /api/loans",
+      "result": "Daftar hanya memuat peminjaman milik token yang aktif dan menampilkan judul buku relasinya.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\18-daftar-peminjaman.png"
+      ],
+      "caption": "Melihat peminjaman sendiri"
+    },
+    {
+      "title": "Mengembalikan buku",
+      "action": "Pilih aksi pengembalian pada peminjaman sendiri.",
+      "endpoint": "PATCH /api/loans/{id}",
+      "result": "Status berubah menjadi Dikembalikan.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\19-status-dikembalikan.png"
+      ],
+      "caption": "Mengembalikan buku"
+    },
+    {
+      "title": "Menghapus peminjaman sendiri",
+      "action": "Pilih hapus, periksa dialog, dan setujui konfirmasi.",
+      "endpoint": "DELETE /api/loans/{id}",
+      "result": "Respons berhasil diterima dan catatan hilang dari daftar.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\20-konfirmasi-hapus-peminjaman.png",
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\21-peminjaman-dihapus.png"
+      ],
+      "caption": "Menghapus peminjaman sendiri"
+    },
+    {
+      "title": "Logout dan pembatasan tampilan tamu",
+      "action": "Logout, lalu buka kembali detail buku.",
+      "endpoint": "POST /api/auth/logout dan GET /api/books/{id}",
+      "result": "Token dicabut dan katalog kembali sebagai tamu; tombol pengelolaan tidak muncul.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\22-logout.png",
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\22b-detail-tamu.png"
+      ],
+      "caption": "Logout dan pembatasan tampilan tamu"
+    },
+    {
+      "title": "Hak akses peminjaman dengan dua akun",
+      "action": "Login sebagai Andi, lalu kirim perubahan peminjaman milik Salsabila melalui LoanCubit.",
+      "endpoint": "PATCH /api/loans/{id}",
+      "result": "Laravel mengembalikan 403 dan pesan This action is unauthorized. ditampilkan pada halaman peminjaman.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\23-hak-akses-403.png"
+      ],
+      "caption": "Hak akses peminjaman dengan dua akun"
+    },
+    {
+      "title": "Pemulihan sesi dari penyimpanan perangkat",
+      "action": "Buat instansi aplikasi dan ApiService baru menggunakan shared_preferences yang sama.",
+      "endpoint": "GET /api/auth/me",
+      "result": "Identitas Andi kembali dimuat tanpa mengisi password.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\24-sesi-tersimpan.png"
+      ],
+      "caption": "Pemulihan sesi dari penyimpanan perangkat"
+    },
+    {
+      "title": "Penanganan layanan yang tidak tersedia",
+      "action": "Arahkan instansi pengujian ke port 8999 yang tidak memiliki server.",
+      "endpoint": "GET /api/books pada port pengujian 8999",
+      "result": "Tampilan Oops, gagal terhubung dan pilihan mencoba kembali tersedia.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\25-server-tidak-berjalan.png"
+      ],
+      "caption": "Penanganan layanan yang tidak tersedia"
+    },
+    {
+      "title": "Menghapus buku dan sampul",
+      "action": "Hapus peminjaman terkait milik akun pertama, lalu konfirmasi hapus buku.",
+      "endpoint": "DELETE /api/loans/{id} dan DELETE /api/books/{id}",
+      "result": "Buku hilang dari daftar setelah server menyelesaikan penghapusan.",
+      "screenshots": [
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\26-konfirmasi-hapus-buku.png",
+        "D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 11\\sipustaka_mobile_707012400067\\docs\\bukti\\27-buku-dihapus.png"
+      ],
+      "caption": "Menghapus buku dan sampul"
+    }
+  ],
+  "http_records": [
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 200,
+      "time_utc": "2026-12-01T00:03:36.893314Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/11",
+      "status": 200,
+      "time_utc": "2026-12-01T00:03:42.845378Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 201,
+      "time_utc": "2026-12-01T00:03:59.074705Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 422,
+      "time_utc": "2026-12-01T00:04:09.980269Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 401,
+      "time_utc": "2026-12-01T00:04:20.170942Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "time_utc": "2026-12-01T00:04:25.749571Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books",
+      "status": 422,
+      "time_utc": "2026-12-01T00:04:33.138558Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books",
+      "status": 422,
+      "time_utc": "2026-12-01T00:04:43.658434Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books",
+      "status": 201,
+      "time_utc": "2026-12-01T00:04:49.210791Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 200,
+      "time_utc": "2026-12-01T00:04:49.749540Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/15",
+      "status": 200,
+      "time_utc": "2026-12-01T00:04:53.315988Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/15/cover",
+      "status": 200,
+      "time_utc": "2026-12-01T00:04:54.682456Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books/15",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:03.046457Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:03.568111Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/15/cover",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:05.298399Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/loans",
+      "status": 201,
+      "time_utc": "2026-12-01T00:05:09.509695Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:10.029085Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:13.381522Z"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/loans/7",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:15.730469Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:16.246485Z"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/loans/7",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:20.546449Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:21.063905Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/loans",
+      "status": 201,
+      "time_utc": "2026-12-01T00:05:22.930201Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:23.445854Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 201,
+      "time_utc": "2026-12-01T00:05:23.993093Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:26.045943Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/15",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:28.843100Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:35.126116Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:38.203285Z"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/loans/8",
+      "status": 403,
+      "time_utc": "2026-12-01T00:05:39.435132Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:42.053047Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:42.372281Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 0,
+      "network_error": true,
+      "time_utc": "2026-12-01T00:05:46.127263Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 0,
+      "network_error": true,
+      "time_utc": "2026-12-01T00:05:46.128974Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:48.052946Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:48.353789Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:49.373305Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:49.907010Z"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/loans/8",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:50.429174Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:50.941307Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/15",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:52.608480Z"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/books/15",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:56.177039Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:56.692111Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:58.803947Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:59.347690Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:59.833512Z"
+    }
+  ],
+  "screenshots_sha256": {
+    "00-katalog-tamu.png": "a79937febbb42e6e752282aa96a5ac5b402e6a81f1548ad9ec7769fab7e6b95f",
+    "01-detail-tamu.png": "ff837b164579d72d71c7c13013a150bcd3e8f119bb7895bbe255197b72f1196e",
+    "02-form-registrasi.png": "f0ce85c9637f88e1a4d415145e81efdfeb245853c6ad2f7d5502e84123d625fb",
+    "03-registrasi-201.png": "876a333d5bc99f89621dec20826cd6db063516b3bb18214d74e63b2052654d56",
+    "04-email-duplikat-422.png": "ca13e5c65171bca6a1edb41d67a0899b711fedc02be9a8a74644c95e48216543",
+    "05-login-gagal-401.png": "93add56b8ec14d693cb856cd509ea9c8f237319c8ac63a136fa34e53859c56f5",
+    "06-login-berhasil.png": "3c919f340656b8e4b47e2904782c39e3d988a4ec9d47916e8c72e2cadc521676",
+    "07-form-buku.png": "31e87d345879228b0d07ebc43ddf800b935e06c2e7298bdb73ae1f06837e37bb",
+    "08-validasi-buku-422.png": "3ecd79ff41ff11a88de4eda6606c10416f2e99ebe7275d7625272ec5a1693534",
+    "09-sampul-terlalu-besar.png": "fb193686a57cfa1738eada84fb66f732a65ccce036d44667e5e6552554a281ed",
+    "10-format-sampul-salah.png": "d9200034469f08b672a3e688a174fbdec830c8f63fdf6dbf3dfff0b8d8fda23d",
+    "10b-validasi-sampul-laravel-422.png": "d9200034469f08b672a3e688a174fbdec830c8f63fdf6dbf3dfff0b8d8fda23d",
+    "11-pratinjau-sampul.png": "7120e0209aaaf119bad8e0a098c08c2a61c5672fafe5de03108264be2f8b0ba8",
+    "12-buku-ditambahkan.png": "63d54aa883e58be607ee7d1beb37d8ea101a399c3cd1ccd000c1ab617998f173",
+    "13-detail-sampul.png": "785a1d26a1088dff1d0c5f6c3a114c9cb21d3ce84ae96cd2037b5b92e1ece99b",
+    "14-ubah-buku-sampul.png": "c41ec0e66e80b74cf108b8089a64e22fdb373edb5be4ce727497f8db5ac110a8",
+    "15-buku-diubah.png": "0b4176787c7fda93e109750b41f132f535449582a6f65d09c0ef46b53f4b2551",
+    "16-form-peminjaman.png": "0e8d73117a4c93415c57f6fb1b4f97bfe4909ec708600db5b1da147d20974405",
+    "17-peminjaman-201.png": "2f280dbf9a123ec83baac18b8ffeb15264dbf5f7128a05a80642ef24e901926b",
+    "18-daftar-peminjaman.png": "b6905d348d1781a7a5b873661f3cb0f7a579a142ddd7d5079e5e8b4b97dd68f2",
+    "19-status-dikembalikan.png": "075234bc8c12ab92f27908a7e0b112d0a21f638376d2a0dc2b6925de382760d6",
+    "20-konfirmasi-hapus-peminjaman.png": "b1b97f29650f053c5ed53943f1f6cc934ff715709ec706b1dc23f385f7a75588",
+    "21-peminjaman-dihapus.png": "d69d08d157901cae2c92f8f4ee71b482391c8a86bdd0c4cd64587016cf0a142e",
+    "22-logout.png": "92f8e5f637efaabe54647d3c5a5ceea6a41ef86b286dcfaeb1b4012801ade118",
+    "22b-detail-tamu.png": "9694fb9589b2af3a83d0d94f943b30b438ad6c91e4c9d37d123480bcafba0996",
+    "23-hak-akses-403.png": "1877451716bfc000b92d8291d480e4d13eb0f140762b4f6c4721c0530f5246ff",
+    "24-sesi-tersimpan.png": "3d2d133abb7af72bf5daf247fc804c80bbc50e58edc23ae6eb015171b23f25d1",
+    "25-server-tidak-berjalan.png": "274a6ae6014f8d287430ef8efe18920a1bbd4531eca26b5e58a03cc933181cf6",
+    "26-konfirmasi-hapus-buku.png": "9644f2682cedc6409ea79a9a0c3e5be7e36f4fccf405d976fc165c861df7949b",
+    "27-buku-dihapus.png": "c0defa7d65e15233512e69778baa5b879a2835e8cb5cd6825bac4d7d6dc9b09c",
+    "28-akhir-pengujian.png": "60bbf85715c780295b3d5a82d5025ec1eeba1f5354f377e12251f135b97242fd"
+  },
+  "method_notes": [
+    "All HTTP requests reached the actual Laravel API.",
+    "Only native file selection was replaced by fixture byte selection; app validation, preview and upload ran normally.",
+    "The offline screen used an actual unreachable endpoint on port 8999.",
+    "The stored-session screenshot reconstructs the app with a fresh ApiService and real device preferences."
+  ]
+}

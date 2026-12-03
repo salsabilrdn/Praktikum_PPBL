@@ -1,0 +1,766 @@
+{
+  "project": "SiPustaka",
+  "run": "1796083406873",
+  "status": "passed",
+  "evidence": [
+    {
+      "name": "00-katalog-tamu.png",
+      "description": "Daftar buku dapat dilihat tanpa login",
+      "validation": null,
+      "time_utc": "2026-12-01T00:03:40.974771Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books",
+        "status": 200,
+        "time_utc": "2026-12-01T00:03:36.893314Z"
+      }
+    },
+    {
+      "name": "01-detail-tamu.png",
+      "description": "Detail buku publik tanpa tombol ubah dan hapus",
+      "validation": null,
+      "time_utc": "2026-12-01T00:03:45.316561Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/11",
+        "status": 200,
+        "time_utc": "2026-12-01T00:03:42.845378Z"
+      }
+    },
+    {
+      "name": "02-form-registrasi.png",
+      "description": "Form registrasi akun pertama",
+      "validation": null,
+      "time_utc": "2026-12-01T00:03:57.350775Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/11",
+        "status": 200,
+        "time_utc": "2026-12-01T00:03:42.845378Z"
+      }
+    },
+    {
+      "name": "03-registrasi-201.png",
+      "description": "Registrasi berhasil dengan respons HTTP 201",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:03.109422Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/register",
+        "status": 201,
+        "time_utc": "2026-12-01T00:03:59.074705Z"
+      }
+    },
+    {
+      "name": "04-email-duplikat-422.png",
+      "description": "API SiPustaka menolak email duplikat dengan HTTP 422",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:14.119561Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/register",
+        "status": 422,
+        "time_utc": "2026-12-01T00:04:09.980269Z"
+      }
+    },
+    {
+      "name": "05-login-gagal-401.png",
+      "description": "Password salah menghasilkan HTTP 401 dan pesan Laravel",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:22.227743Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/login",
+        "status": 401,
+        "time_utc": "2026-12-01T00:04:20.170942Z"
+      }
+    },
+    {
+      "name": "06-login-berhasil.png",
+      "description": "Login berhasil dan tombol pengelolaan buku muncul",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:28.622446Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/login",
+        "status": 200,
+        "time_utc": "2026-12-01T00:04:25.749571Z"
+      }
+    },
+    {
+      "name": "07-form-buku.png",
+      "description": "Form tambah buku dan pilihan sampul",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:31.926954Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/login",
+        "status": 200,
+        "time_utc": "2026-12-01T00:04:25.749571Z"
+      }
+    },
+    {
+      "name": "08-validasi-buku-422.png",
+      "description": "Form kosong dikirim ke Laravel dan ditolak HTTP 422",
+      "validation": "server",
+      "time_utc": "2026-12-01T00:04:34.725103Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/books",
+        "status": 422,
+        "time_utc": "2026-12-01T00:04:33.138558Z"
+      }
+    },
+    {
+      "name": "09-sampul-terlalu-besar.png",
+      "description": "Sampul lebih dari 2 MB ditolak sebelum request",
+      "validation": "client",
+      "time_utc": "2026-12-01T00:04:41.076847Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/books",
+        "status": 422,
+        "time_utc": "2026-12-01T00:04:33.138558Z"
+      }
+    },
+    {
+      "name": "10-format-sampul-salah.png",
+      "description": "File txt ditolak oleh pemeriksaan ekstensi aplikasi",
+      "validation": "client",
+      "time_utc": "2026-12-01T00:04:43.136278Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/books",
+        "status": 422,
+        "time_utc": "2026-12-01T00:04:33.138558Z"
+      }
+    },
+    {
+      "name": "10b-validasi-sampul-laravel-422.png",
+      "description": "Request berkas txt langsung melalui Cubit juga ditolak oleh Laravel dengan HTTP 422",
+      "validation": "server",
+      "time_utc": "2026-12-01T00:04:44.438246Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/books",
+        "status": 422,
+        "time_utc": "2026-12-01T00:04:43.658434Z"
+      }
+    },
+    {
+      "name": "11-pratinjau-sampul.png",
+      "description": "Pratinjau berkas jpg yang akan dikirim melalui multipart",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:47.981965Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/books",
+        "status": 422,
+        "time_utc": "2026-12-01T00:04:43.658434Z"
+      }
+    },
+    {
+      "name": "12-buku-ditambahkan.png",
+      "description": "Buku baru tampil di daftar sesudah HTTP 201",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:51.957524Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books",
+        "status": 200,
+        "time_utc": "2026-12-01T00:04:49.749540Z"
+      }
+    },
+    {
+      "name": "13-detail-sampul.png",
+      "description": "Sampul dimuat melalui endpoint GET books id cover",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:55.386824Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/15/cover",
+        "status": 200,
+        "time_utc": "2026-12-01T00:04:54.682456Z"
+      }
+    },
+    {
+      "name": "14-ubah-buku-sampul.png",
+      "description": "Form ubah buku dan ganti sampul",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:02.145134Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/15/cover",
+        "status": 200,
+        "time_utc": "2026-12-01T00:04:54.682456Z"
+      }
+    },
+    {
+      "name": "15-buku-diubah.png",
+      "description": "Perubahan buku menggunakan POST dan method spoofing PATCH",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:06.260966Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/15/cover",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:05.298399Z"
+      }
+    },
+    {
+      "name": "16-form-peminjaman.png",
+      "description": "Form peminjaman dengan tanggal pinjam dan kembali",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:08.578956Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/15/cover",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:05.298399Z"
+      }
+    },
+    {
+      "name": "17-peminjaman-201.png",
+      "description": "Peminjaman tersimpan dengan HTTP 201",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:10.927836Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/loans",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:10.029085Z"
+      }
+    },
+    {
+      "name": "18-daftar-peminjaman.png",
+      "description": "Daftar peminjaman hanya untuk pemilik token",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:14.809639Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/loans",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:13.381522Z"
+      }
+    },
+    {
+      "name": "19-status-dikembalikan.png",
+      "description": "Status peminjaman diubah menjadi Dikembalikan",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:17.577063Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/loans",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:16.246485Z"
+      }
+    },
+    {
+      "name": "20-konfirmasi-hapus-peminjaman.png",
+      "description": "Dialog konfirmasi hapus peminjaman",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:19.628124Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/loans",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:16.246485Z"
+      }
+    },
+    {
+      "name": "21-peminjaman-dihapus.png",
+      "description": "Peminjaman hilang dari daftar setelah DELETE berhasil",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:21.975712Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/loans",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:21.063905Z"
+      }
+    },
+    {
+      "name": "22-logout.png",
+      "description": "Logout mencabut token dan mengembalikan katalog tamu",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:27.552720Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/logout",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:26.045943Z"
+      }
+    },
+    {
+      "name": "22b-detail-tamu.png",
+      "description": "Detail buku dapat dibaca tamu tanpa tombol pengelolaan",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:30.314058Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/15",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:28.843100Z"
+      }
+    },
+    {
+      "name": "23-hak-akses-403.png",
+      "description": "Akun Andi ditolak HTTP 403 saat mengubah peminjaman milik Salsabila",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:40.007386Z",
+      "last_http": {
+        "method": "PATCH",
+        "path": "/api/loans/8",
+        "status": 403,
+        "time_utc": "2026-12-01T00:05:39.435132Z"
+      }
+    },
+    {
+      "name": "24-sesi-tersimpan.png",
+      "description": "ApiService baru memulihkan token dari shared preferences dan memanggil auth me",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:43.418649Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/auth/me",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:42.372281Z"
+      }
+    },
+    {
+      "name": "25-server-tidak-berjalan.png",
+      "description": "Alamat API pengujian port 8999 tidak memiliki server berjalan",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:47.075129Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/auth/me",
+        "status": 0,
+        "network_error": true,
+        "time_utc": "2026-12-01T00:05:46.128974Z"
+      }
+    },
+    {
+      "name": "26-konfirmasi-hapus-buku.png",
+      "description": "Dialog konfirmasi hapus buku dan sampulnya",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:55.236054Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/15",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:52.608480Z"
+      }
+    },
+    {
+      "name": "27-buku-dihapus.png",
+      "description": "Buku dan sampul dihapus setelah DELETE berhasil",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:58.279369Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:56.692111Z"
+      }
+    },
+    {
+      "name": "28-akhir-pengujian.png",
+      "description": "Akun kedua login dengan token tersimpan pada perangkat",
+      "validation": null,
+      "time_utc": "2026-12-01T00:06:00.890302Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/auth/me",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:59.833512Z"
+      }
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 200,
+      "time_utc": "2026-12-01T00:03:36.893314Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/11",
+      "status": 200,
+      "time_utc": "2026-12-01T00:03:42.845378Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 201,
+      "time_utc": "2026-12-01T00:03:59.074705Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 422,
+      "time_utc": "2026-12-01T00:04:09.980269Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 401,
+      "time_utc": "2026-12-01T00:04:20.170942Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "time_utc": "2026-12-01T00:04:25.749571Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books",
+      "status": 422,
+      "time_utc": "2026-12-01T00:04:33.138558Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books",
+      "status": 422,
+      "time_utc": "2026-12-01T00:04:43.658434Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books",
+      "status": 201,
+      "time_utc": "2026-12-01T00:04:49.210791Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 200,
+      "time_utc": "2026-12-01T00:04:49.749540Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/15",
+      "status": 200,
+      "time_utc": "2026-12-01T00:04:53.315988Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/15/cover",
+      "status": 200,
+      "time_utc": "2026-12-01T00:04:54.682456Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books/15",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:03.046457Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:03.568111Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/15/cover",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:05.298399Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/loans",
+      "status": 201,
+      "time_utc": "2026-12-01T00:05:09.509695Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:10.029085Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:13.381522Z"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/loans/7",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:15.730469Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:16.246485Z"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/loans/7",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:20.546449Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:21.063905Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/loans",
+      "status": 201,
+      "time_utc": "2026-12-01T00:05:22.930201Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:23.445854Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 201,
+      "time_utc": "2026-12-01T00:05:23.993093Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:26.045943Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/15",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:28.843100Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:35.126116Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:38.203285Z"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/loans/8",
+      "status": 403,
+      "time_utc": "2026-12-01T00:05:39.435132Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:42.053047Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:42.372281Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 0,
+      "network_error": true,
+      "time_utc": "2026-12-01T00:05:46.127263Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 0,
+      "network_error": true,
+      "time_utc": "2026-12-01T00:05:46.128974Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:48.052946Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:48.353789Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:49.373305Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:49.907010Z"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/loans/8",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:50.429174Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/loans",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:50.941307Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books/15",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:52.608480Z"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/books/15",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:56.177039Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/books",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:56.692111Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:58.803947Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:59.347690Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "time_utc": "2026-12-01T00:05:59.833512Z"
+    }
+  ],
+  "screenshots": [
+    {
+      "screenshotName": "00-katalog-tamu"
+    },
+    {
+      "screenshotName": "01-detail-tamu"
+    },
+    {
+      "screenshotName": "02-form-registrasi"
+    },
+    {
+      "screenshotName": "03-registrasi-201"
+    },
+    {
+      "screenshotName": "04-email-duplikat-422"
+    },
+    {
+      "screenshotName": "05-login-gagal-401"
+    },
+    {
+      "screenshotName": "06-login-berhasil"
+    },
+    {
+      "screenshotName": "07-form-buku"
+    },
+    {
+      "screenshotName": "08-validasi-buku-422"
+    },
+    {
+      "screenshotName": "09-sampul-terlalu-besar"
+    },
+    {
+      "screenshotName": "10-format-sampul-salah"
+    },
+    {
+      "screenshotName": "10b-validasi-sampul-laravel-422"
+    },
+    {
+      "screenshotName": "11-pratinjau-sampul"
+    },
+    {
+      "screenshotName": "12-buku-ditambahkan"
+    },
+    {
+      "screenshotName": "13-detail-sampul"
+    },
+    {
+      "screenshotName": "14-ubah-buku-sampul"
+    },
+    {
+      "screenshotName": "15-buku-diubah"
+    },
+    {
+      "screenshotName": "16-form-peminjaman"
+    },
+    {
+      "screenshotName": "17-peminjaman-201"
+    },
+    {
+      "screenshotName": "18-daftar-peminjaman"
+    },
+    {
+      "screenshotName": "19-status-dikembalikan"
+    },
+    {
+      "screenshotName": "20-konfirmasi-hapus-peminjaman"
+    },
+    {
+      "screenshotName": "21-peminjaman-dihapus"
+    },
+    {
+      "screenshotName": "22-logout"
+    },
+    {
+      "screenshotName": "22b-detail-tamu"
+    },
+    {
+      "screenshotName": "23-hak-akses-403"
+    },
+    {
+      "screenshotName": "24-sesi-tersimpan"
+    },
+    {
+      "screenshotName": "25-server-tidak-berjalan"
+    },
+    {
+      "screenshotName": "26-konfirmasi-hapus-buku"
+    },
+    {
+      "screenshotName": "27-buku-dihapus"
+    },
+    {
+      "screenshotName": "28-akhir-pengujian"
+    }
+  ],
+  "accounts": {
+    "first_email": "salsa.sipustaka.1796083406873@example.com",
+    "second_email": "andi.sipustaka.1796083406873@example.com"
+  },
+  "method_notes": [
+    "All HTTP requests reached the actual Laravel API.",
+    "Only native file selection was replaced by fixture byte selection; app validation, preview and upload ran normally.",
+    "The offline screen used an actual unreachable endpoint on port 8999.",
+    "The stored-session screenshot reconstructs the app with a fresh ApiService and real device preferences."
+  ],
+  "repository_note": "Screenshot PNG files are retained separately; duplicate PNG byte arrays are omitted from this repository copy."
+}

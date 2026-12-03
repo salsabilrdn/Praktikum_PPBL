@@ -1,0 +1,481 @@
+{
+  "project": "SiPustaka",
+  "capture": "Flutter integration_test takeScreenshot on Android emulator, original bytes saved by extended driver",
+  "screenshots": [
+    {
+      "name": "00-katalog-tamu.png",
+      "description": "Daftar buku dapat dilihat tanpa login",
+      "validation": null,
+      "time_utc": "2026-12-01T00:03:40.974771Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books",
+        "status": 200,
+        "time_utc": "2026-12-01T00:03:36.893314Z"
+      },
+      "sha256": "a79937febbb42e6e752282aa96a5ac5b402e6a81f1548ad9ec7769fab7e6b95f",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "01-detail-tamu.png",
+      "description": "Detail buku publik tanpa tombol ubah dan hapus",
+      "validation": null,
+      "time_utc": "2026-12-01T00:03:45.316561Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/11",
+        "status": 200,
+        "time_utc": "2026-12-01T00:03:42.845378Z"
+      },
+      "sha256": "ff837b164579d72d71c7c13013a150bcd3e8f119bb7895bbe255197b72f1196e",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "02-form-registrasi.png",
+      "description": "Form registrasi akun pertama",
+      "validation": null,
+      "time_utc": "2026-12-01T00:03:57.350775Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/11",
+        "status": 200,
+        "time_utc": "2026-12-01T00:03:42.845378Z"
+      },
+      "sha256": "f0ce85c9637f88e1a4d415145e81efdfeb245853c6ad2f7d5502e84123d625fb",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "03-registrasi-201.png",
+      "description": "Registrasi berhasil dengan respons HTTP 201",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:03.109422Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/register",
+        "status": 201,
+        "time_utc": "2026-12-01T00:03:59.074705Z"
+      },
+      "sha256": "876a333d5bc99f89621dec20826cd6db063516b3bb18214d74e63b2052654d56",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "04-email-duplikat-422.png",
+      "description": "API SiPustaka menolak email duplikat dengan HTTP 422",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:14.119561Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/register",
+        "status": 422,
+        "time_utc": "2026-12-01T00:04:09.980269Z"
+      },
+      "sha256": "ca13e5c65171bca6a1edb41d67a0899b711fedc02be9a8a74644c95e48216543",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "05-login-gagal-401.png",
+      "description": "Password salah menghasilkan HTTP 401 dan pesan Laravel",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:22.227743Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/login",
+        "status": 401,
+        "time_utc": "2026-12-01T00:04:20.170942Z"
+      },
+      "sha256": "93add56b8ec14d693cb856cd509ea9c8f237319c8ac63a136fa34e53859c56f5",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "06-login-berhasil.png",
+      "description": "Login berhasil dan tombol pengelolaan buku muncul",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:28.622446Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/login",
+        "status": 200,
+        "time_utc": "2026-12-01T00:04:25.749571Z"
+      },
+      "sha256": "3c919f340656b8e4b47e2904782c39e3d988a4ec9d47916e8c72e2cadc521676",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "07-form-buku.png",
+      "description": "Form tambah buku dan pilihan sampul",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:31.926954Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/login",
+        "status": 200,
+        "time_utc": "2026-12-01T00:04:25.749571Z"
+      },
+      "sha256": "31e87d345879228b0d07ebc43ddf800b935e06c2e7298bdb73ae1f06837e37bb",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "08-validasi-buku-422.png",
+      "description": "Form kosong dikirim ke Laravel dan ditolak HTTP 422",
+      "validation": "server",
+      "time_utc": "2026-12-01T00:04:34.725103Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/books",
+        "status": 422,
+        "time_utc": "2026-12-01T00:04:33.138558Z"
+      },
+      "sha256": "3ecd79ff41ff11a88de4eda6606c10416f2e99ebe7275d7625272ec5a1693534",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "09-sampul-terlalu-besar.png",
+      "description": "Sampul lebih dari 2 MB ditolak sebelum request",
+      "validation": "client",
+      "time_utc": "2026-12-01T00:04:41.076847Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/books",
+        "status": 422,
+        "time_utc": "2026-12-01T00:04:33.138558Z"
+      },
+      "sha256": "fb193686a57cfa1738eada84fb66f732a65ccce036d44667e5e6552554a281ed",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "10-format-sampul-salah.png",
+      "description": "File txt ditolak oleh pemeriksaan ekstensi aplikasi",
+      "validation": "client",
+      "time_utc": "2026-12-01T00:04:43.136278Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/books",
+        "status": 422,
+        "time_utc": "2026-12-01T00:04:33.138558Z"
+      },
+      "sha256": "d9200034469f08b672a3e688a174fbdec830c8f63fdf6dbf3dfff0b8d8fda23d",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "10b-validasi-sampul-laravel-422.png",
+      "description": "Request berkas txt langsung melalui Cubit juga ditolak oleh Laravel dengan HTTP 422",
+      "validation": "server",
+      "time_utc": "2026-12-01T00:04:44.438246Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/books",
+        "status": 422,
+        "time_utc": "2026-12-01T00:04:43.658434Z"
+      },
+      "sha256": "d9200034469f08b672a3e688a174fbdec830c8f63fdf6dbf3dfff0b8d8fda23d",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "11-pratinjau-sampul.png",
+      "description": "Pratinjau berkas jpg yang akan dikirim melalui multipart",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:47.981965Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/books",
+        "status": 422,
+        "time_utc": "2026-12-01T00:04:43.658434Z"
+      },
+      "sha256": "7120e0209aaaf119bad8e0a098c08c2a61c5672fafe5de03108264be2f8b0ba8",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "12-buku-ditambahkan.png",
+      "description": "Buku baru tampil di daftar sesudah HTTP 201",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:51.957524Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books",
+        "status": 200,
+        "time_utc": "2026-12-01T00:04:49.749540Z"
+      },
+      "sha256": "63d54aa883e58be607ee7d1beb37d8ea101a399c3cd1ccd000c1ab617998f173",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "13-detail-sampul.png",
+      "description": "Sampul dimuat melalui endpoint GET books id cover",
+      "validation": null,
+      "time_utc": "2026-12-01T00:04:55.386824Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/15/cover",
+        "status": 200,
+        "time_utc": "2026-12-01T00:04:54.682456Z"
+      },
+      "sha256": "785a1d26a1088dff1d0c5f6c3a114c9cb21d3ce84ae96cd2037b5b92e1ece99b",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "14-ubah-buku-sampul.png",
+      "description": "Form ubah buku dan ganti sampul",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:02.145134Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/15/cover",
+        "status": 200,
+        "time_utc": "2026-12-01T00:04:54.682456Z"
+      },
+      "sha256": "c41ec0e66e80b74cf108b8089a64e22fdb373edb5be4ce727497f8db5ac110a8",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "15-buku-diubah.png",
+      "description": "Perubahan buku menggunakan POST dan method spoofing PATCH",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:06.260966Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/15/cover",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:05.298399Z"
+      },
+      "sha256": "0b4176787c7fda93e109750b41f132f535449582a6f65d09c0ef46b53f4b2551",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "16-form-peminjaman.png",
+      "description": "Form peminjaman dengan tanggal pinjam dan kembali",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:08.578956Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/15/cover",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:05.298399Z"
+      },
+      "sha256": "0e8d73117a4c93415c57f6fb1b4f97bfe4909ec708600db5b1da147d20974405",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "17-peminjaman-201.png",
+      "description": "Peminjaman tersimpan dengan HTTP 201",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:10.927836Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/loans",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:10.029085Z"
+      },
+      "sha256": "2f280dbf9a123ec83baac18b8ffeb15264dbf5f7128a05a80642ef24e901926b",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "18-daftar-peminjaman.png",
+      "description": "Daftar peminjaman hanya untuk pemilik token",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:14.809639Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/loans",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:13.381522Z"
+      },
+      "sha256": "b6905d348d1781a7a5b873661f3cb0f7a579a142ddd7d5079e5e8b4b97dd68f2",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "19-status-dikembalikan.png",
+      "description": "Status peminjaman diubah menjadi Dikembalikan",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:17.577063Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/loans",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:16.246485Z"
+      },
+      "sha256": "075234bc8c12ab92f27908a7e0b112d0a21f638376d2a0dc2b6925de382760d6",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "20-konfirmasi-hapus-peminjaman.png",
+      "description": "Dialog konfirmasi hapus peminjaman",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:19.628124Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/loans",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:16.246485Z"
+      },
+      "sha256": "b1b97f29650f053c5ed53943f1f6cc934ff715709ec706b1dc23f385f7a75588",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "21-peminjaman-dihapus.png",
+      "description": "Peminjaman hilang dari daftar setelah DELETE berhasil",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:21.975712Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/loans",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:21.063905Z"
+      },
+      "sha256": "d69d08d157901cae2c92f8f4ee71b482391c8a86bdd0c4cd64587016cf0a142e",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "22-logout.png",
+      "description": "Logout mencabut token dan mengembalikan katalog tamu",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:27.552720Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/logout",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:26.045943Z"
+      },
+      "sha256": "92f8e5f637efaabe54647d3c5a5ceea6a41ef86b286dcfaeb1b4012801ade118",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "22b-detail-tamu.png",
+      "description": "Detail buku dapat dibaca tamu tanpa tombol pengelolaan",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:30.314058Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/15",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:28.843100Z"
+      },
+      "sha256": "9694fb9589b2af3a83d0d94f943b30b438ad6c91e4c9d37d123480bcafba0996",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "23-hak-akses-403.png",
+      "description": "Akun Andi ditolak HTTP 403 saat mengubah peminjaman milik Salsabila",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:40.007386Z",
+      "last_http": {
+        "method": "PATCH",
+        "path": "/api/loans/8",
+        "status": 403,
+        "time_utc": "2026-12-01T00:05:39.435132Z"
+      },
+      "sha256": "1877451716bfc000b92d8291d480e4d13eb0f140762b4f6c4721c0530f5246ff",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "24-sesi-tersimpan.png",
+      "description": "ApiService baru memulihkan token dari shared preferences dan memanggil auth me",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:43.418649Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/auth/me",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:42.372281Z"
+      },
+      "sha256": "3d2d133abb7af72bf5daf247fc804c80bbc50e58edc23ae6eb015171b23f25d1",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "25-server-tidak-berjalan.png",
+      "description": "Alamat API pengujian port 8999 tidak memiliki server berjalan",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:47.075129Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/auth/me",
+        "status": 0,
+        "network_error": true,
+        "time_utc": "2026-12-01T00:05:46.128974Z"
+      },
+      "sha256": "274a6ae6014f8d287430ef8efe18920a1bbd4531eca26b5e58a03cc933181cf6",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "26-konfirmasi-hapus-buku.png",
+      "description": "Dialog konfirmasi hapus buku dan sampulnya",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:55.236054Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books/15",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:52.608480Z"
+      },
+      "sha256": "9644f2682cedc6409ea79a9a0c3e5be7e36f4fccf405d976fc165c861df7949b",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "27-buku-dihapus.png",
+      "description": "Buku dan sampul dihapus setelah DELETE berhasil",
+      "validation": null,
+      "time_utc": "2026-12-01T00:05:58.279369Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/books",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:56.692111Z"
+      },
+      "sha256": "c0defa7d65e15233512e69778baa5b879a2835e8cb5cd6825bac4d7d6dc9b09c",
+      "width": 480,
+      "height": 960
+    },
+    {
+      "name": "28-akhir-pengujian.png",
+      "description": "Akun kedua login dengan token tersimpan pada perangkat",
+      "validation": null,
+      "time_utc": "2026-12-01T00:06:00.890302Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/auth/me",
+        "status": 200,
+        "time_utc": "2026-12-01T00:05:59.833512Z"
+      },
+      "sha256": "60bbf85715c780295b3d5a82d5025ec1eeba1f5354f377e12251f135b97242fd",
+      "width": 480,
+      "height": 960
+    }
+  ],
+  "request_count": 46,
+  "status_counts": {
+    "200": 34,
+    "201": 5,
+    "422": 3,
+    "401": 1,
+    "403": 1,
+    "0": 2
+  }
+}

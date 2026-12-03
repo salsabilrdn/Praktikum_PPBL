@@ -1,0 +1,11 @@
+{
+  "mode": "production release AOT",
+  "action": "Tap attachment tile in Blog Post, LaunchMode.externalApplication",
+  "handler": "com.android.chrome",
+  "observed_url": "http://10.0.2.2:8000/api/posts/13/file",
+  "visual_result": "Uploaded JPEG visible",
+  "screenshots_sha256": {
+    "native-lampiran-sebelum-buka.png": "492b3837ca597275964b1fbf33a328964620d8511aafe37b908dd85cbf6cc206",
+    "native-lampiran-di-browser.png": "94b45c49b41ebdb523a0c1a7e67238bcfc069a8e78cd024dbf59c9b7a299f1df"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Pink",
+  "primary": "#C2185B",
+  "accent": "#DB2777",
+  "background": "#FFF4F8",
+  "softPink": "#FCE4EC",
+  "screenshots_recaptured": 31,
+  "source_sha256": "1b96e27ca3cfa6e1be45ae055c3a24e6df7feb17f1e1edb08a152e2e5117c0e6",
+  "release_apk_sha256": "068d53e7639507595c52b0658b0dd6dbdda24d3c38d2f4d9be77473d5f3d2915"
+}

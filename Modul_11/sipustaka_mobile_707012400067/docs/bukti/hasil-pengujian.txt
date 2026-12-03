@@ -1,0 +1,403 @@
+Installing C:\Users\Sabil\Documents\ChatGPT\PPBL\tmp\modul11\apk\sipustaka-pink-integration.apk...        29.0s
+I/le_707012400067( 4572): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/le_707012400067( 4572): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/le_707012400067( 4572): hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/le_707012400067( 4572): hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+D/AccessibilityBridge( 4572): Setting not found: accessibility_display_inversion_enabled, using default: 0
+D/FlutterRenderer( 4572): Width is zero. 0,0
+D/CompatChangeReporter( 4572): Compat change id reported: 377864165; UID 10220; state: ENABLED
+W/HWUI    ( 4572): Unknown dataspace 0
+D/ProfileInstaller( 4572): Installing profile for com.salsabila.sipustaka_mobile_707012400067
+I/WindowExtensionsImpl( 4572): Initializing Window Extensions, vendor API level=9, activity embedding enabled=true
+D/FlutterRenderer( 4572): Width is zero. 0,0
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+I/Choreographer( 4572): Skipped 156 frames!  The application may be doing too much work on its main thread.
+D/WindowLayoutComponentImpl( 4572): Register WindowLayoutInfoListener on Context=com.salsabila.sipustaka_mobile_707012400067.MainActivity@221999b, of which baseContext=android.app.ContextImpl@65ac8e4
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:53192/ACilroNSLhU=/
+VMServiceFlutterDriver: Isolate found with number: 7542493773637615
+VMServiceFlutterDriver: Isolate 7542493773637615 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/Choreographer( 4572): Skipped 87 frames!  The application may be doing too much work on its main thread.
+I/flutter ( 4572): 00:00 +0: SiPustaka pengujian UI terhubung Laravel nyata
+VMServiceFlutterDriver: Connected to Flutter application.
+I/le_707012400067( 4572): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+I/Choreographer( 4572): Skipped 178 frames!  The application may be doing too much work on its main thread.
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:979f107f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+I/le_707012400067( 4572): Background concurrent mark compact GC freed 2091KB AllocSpace bytes, 8(256KB) LOS objects, 49% free, 2426KB/4852KB, paused 1.070ms,27.816ms total 189.658ms
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:918bf0ed: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:918bf0ed: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/CompatChangeReporter( 4572): Compat change id reported: 395521150; UID 10220; state: ENABLED
+W/le_707012400067( 4572): Verification of void io.flutter.embedding.android.FlutterImageView.onSizeChanged(int, int, int, int) took 425.900ms (98.61 bytecodes/s) (0B arena alloc)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:4cb34864: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:4cb34864: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@c63cac8
+I/le_707012400067( 4572): AssetManager2(0x73b058124338) locale list changing from [] to [en-US]
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:48243e41: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+D/InsetsController( 4572): Setting requestedVisibleTypes to -1 (was -9)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:24a096a7: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:24a096a7: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/Choreographer( 4572): Skipped 57 frames!  The application may be doing too much work on its main thread.
+I/HWUI    ( 4572): Davey! duration=1004ms; Flags=0, FrameTimelineVsyncId=20771, IntendedVsync=208763584792, Vsync=209713584754, InputEventId=0, HandleInputStart=209723151900, AnimationStart=209723177500, PerformTraversalsStart=209723214900, DrawStart=209723435300, FrameDeadline=208780251458, FrameStartTime=209716248600, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=209723522400, SyncStart=209743068200, IssueDrawCommandsStart=209743179600, SwapBuffers=209745204300, FrameCompleted=209787241300, DequeueBufferDuration=26800, QueueBufferDuration=959500, GpuCompleted=209787029700, SwapBuffersCompleted=209787241300, DisplayPresentTime=0, CommandSubmissionCompleted=209745204300, 
+D/InputConnectionAdaptor( 4572): The input method toggled cursor monitoring on
+I/AssistStructure( 4572): Flattened final assist data: 468 bytes, containing 1 windows, 3 views
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:d36341da: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:d36341da: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:10bbac6e: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:10bbac6e: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/AssistStructure( 4572): Flattened final assist data: 468 bytes, containing 1 windows, 3 views
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:ccdf9340: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:ccdf9340: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:81ed9478: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:81ed9478: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/AssistStructure( 4572): Flattened final assist data: 468 bytes, containing 1 windows, 3 views
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:a6b1c1ab: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+D/InsetsController( 4572): Setting requestedVisibleTypes to -9 (was -1)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:446771b6: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:446771b6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:1231eac9: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:1231eac9: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W/le_707012400067( 4572): Suspending all threads took: 10.637ms
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+I/le_707012400067( 4572): Background concurrent mark compact GC freed 855KB AllocSpace bytes, 25(1360KB) LOS objects, 49% free, 2590KB/5181KB, paused 35.390ms,107.461ms total 706.129ms
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+I/le_707012400067( 4572): AssetManager2(0x73b0581304f8) locale list changing from [] to [en-US]
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:a88eb5fd: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+D/InsetsController( 4572): Setting requestedVisibleTypes to -1 (was -9)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:af0bc44: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:af0bc44: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+I/AssistStructure( 4572): Flattened final assist data: 468 bytes, containing 1 windows, 3 views
+W/InteractionJankMonitor( 4572): Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.salsabila.sipustaka_mobile_707012400067
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:48243e41: onShown
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@7ba5093
+W/FrameTracker( 4572): Missed SF frame:JANK_COMPOSER, 21901, 332371892, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.salsabila.sipustaka_mobile_707012400067>
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:15ca3926: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:15ca3926: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:44d4487c: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:44d4487c: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+I/AssistStructure( 4572): Flattened final assist data: 468 bytes, containing 1 windows, 3 views
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:6157c0e2: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:6157c0e2: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:c8178b1c: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:c8178b1c: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/AssistStructure( 4572): Flattened final assist data: 468 bytes, containing 1 windows, 3 views
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+D/InputConnectionAdaptor( 4572): The input method toggled cursor monitoring on
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:8a6e5b77: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@7ba5093
+D/InsetsController( 4572): Setting requestedVisibleTypes to -9 (was -1)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:ed36e98b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:ed36e98b: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+I/ImeTracker( 4572): system_server:57b13b4d: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+W/FrameTracker( 4572): Missed App frame:UNKNOWN: 3, 22412, 303564490, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.salsabila.sipustaka_mobile_707012400067>
+W/FrameTracker( 4572): Missed SF frame:UNKNOWN: 3, 22412, 303564490, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.salsabila.sipustaka_mobile_707012400067>
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:af789ce1: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+D/InsetsController( 4572): Setting requestedVisibleTypes to -1 (was -9)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:fa4a5b7a: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:fa4a5b7a: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+D/InputConnectionAdaptor( 4572): The input method toggled cursor monitoring on
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:f89bc0ad: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:f89bc0ad: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:22db0c26: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:22db0c26: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:3dd40784: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+D/InsetsController( 4572): Setting requestedVisibleTypes to -9 (was -1)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:b33c1419: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:b33c1419: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:af789ce1: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@7ba5093
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:c55569c5: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:c55569c5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:a4c1f851: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+D/InsetsController( 4572): Setting requestedVisibleTypes to -1 (was -9)
+D/InputConnectionAdaptor( 4572): The input method toggled cursor monitoring on
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:295e793a: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:295e793a: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:e3b21b8d: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+D/InsetsController( 4572): Setting requestedVisibleTypes to -9 (was -1)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:93be2b8f: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:93be2b8f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@7ba5093
+I/ImeTracker( 4572): system_server:4c11576a: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:85c66c8c: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:85c66c8c: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/le_707012400067( 4572): Background concurrent mark compact GC freed 1377KB AllocSpace bytes, 17(716KB) LOS objects, 49% free, 2990KB/5981KB, paused 1.076ms,20.029ms total 369.430ms
+I/le_707012400067( 4572): AssetManager2(0x73b058135318) locale list changing from [] to [en-US]
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:757d7990: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:757d7990: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:88b8a7c2: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:88b8a7c2: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:34c4c7e7: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+D/InsetsController( 4572): Setting requestedVisibleTypes to -1 (was -9)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:989390de: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:989390de: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+D/InputConnectionAdaptor( 4572): The input method toggled cursor monitoring on
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:58633972: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:58633972: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:1d1ba43e: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:1d1ba43e: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:c2865bef: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:c2865bef: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:8d5f676a: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:8d5f676a: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:a89f1c82: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:a89f1c82: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:d69b3b16: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:d69b3b16: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:34c4c7e7: onShown
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:c4dceeb0: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:c4dceeb0: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:7c9a6bd: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:7c9a6bd: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:d928b3f7: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@7ba5093
+D/InsetsController( 4572): Setting requestedVisibleTypes to -9 (was -1)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:2548ac5c: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:2548ac5c: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+W/FrameTracker( 4572): Missed SF frame:JANK_COMPOSER, 25646, 288810058, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.salsabila.sipustaka_mobile_707012400067>
+I/ImeTracker( 4572): system_server:85f80c7e: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+W/FrameTracker( 4572): Missed App frame:UNKNOWN: 3, 25838, 177676844, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.salsabila.sipustaka_mobile_707012400067>
+W/FrameTracker( 4572): Missed SF frame:UNKNOWN: 3, 25838, 177676844, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.salsabila.sipustaka_mobile_707012400067>
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:e2717235: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:e2717235: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:59beb016: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:59beb016: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:46564b3a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:46564b3a: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:4454a0bf: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:4454a0bf: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/le_707012400067( 4572): NativeAlloc concurrent mark compact GC freed 1148KB AllocSpace bytes, 33(1620KB) LOS objects, 49% free, 2826KB/5653KB, paused 1.523ms,1.834ms total 280.431ms
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@c63cac8
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:a78b121c: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:a78b121c: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:6c170a50: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:6c170a50: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/le_707012400067( 4572): AssetManager2(0x73b058146c58) locale list changing from [] to [en-US]
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:fa0dbcfb: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+D/InsetsController( 4572): Setting requestedVisibleTypes to -1 (was -9)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:90e0ecc0: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:90e0ecc0: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+D/InputConnectionAdaptor( 4572): The input method toggled cursor monitoring on
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:fc746dc9: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:fc746dc9: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:22d84618: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:22d84618: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:fa0dbcfb: onShown
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+D/InputConnectionAdaptor( 4572): The input method toggled cursor monitoring on
+W/FrameTracker( 4572): Missed SF frame:JANK_COMPOSER, 29440, 93891508, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@com.salsabila.sipustaka_mobile_707012400067>
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:3a7ecc42: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:3a7ecc42: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:c5658ccc: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:c5658ccc: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:4fba5aa7: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:4fba5aa7: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:b7f158d0: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:b7f158d0: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:dc95ef1d: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:dc95ef1d: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:88853cb1: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:88853cb1: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:b17d6e11: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@7ba5093
+D/InsetsController( 4572): Setting requestedVisibleTypes to -9 (was -1)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:f095f1c5: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:f095f1c5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+D/FlutterJNI( 4572): Sending viewport metrics to the engine.
+I/ImeTracker( 4572): system_server:8471130: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+W/FrameTracker( 4572): Missed SF frame:JANK_COMPOSER, 29682, 148967822, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@com.salsabila.sipustaka_mobile_707012400067>
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getTextBeforeCursor on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:444656ec: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:444656ec: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+I/le_707012400067( 4572): Background concurrent mark compact GC freed 1128KB AllocSpace bytes, 21(1668KB) LOS objects, 49% free, 3227KB/6454KB, paused 1.090ms,27.315ms total 404.273ms
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:328f4932: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:328f4932: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/le_707012400067( 4572): AssetManager2(0x73b05814dff8) locale list changing from [] to [en-US]
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:3e6d7471: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:3e6d7471: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:7628cadb: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:7628cadb: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@c63cac8
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:6120cf3a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:6120cf3a: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:9d7a6c7f: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:9d7a6c7f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:536fd0e4: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:536fd0e4: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:23d4eb08: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:23d4eb08: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@c63cac8
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:9563e2da: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:9563e2da: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:7b7bee40: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:7b7bee40: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@c63cac8
+I/le_707012400067( 4572): AssetManager2(0x73b058157918) locale list changing from [] to [en-US]
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:703988c7: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+D/InsetsController( 4572): Setting requestedVisibleTypes to -1 (was -9)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:7adbc930: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:7adbc930: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+D/InputConnectionAdaptor( 4572): The input method toggled cursor monitoring on
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:e7edbc89: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:e7edbc89: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:19883657: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 4572): show(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:19883657: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:f1e1d18b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+D/InsetsController( 4572): Setting requestedVisibleTypes to -9 (was -1)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:a60cc075: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:a60cc075: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W/RemoteInputConnectionImpl( 4572): requestCursorUpdates on inactive InputConnection
+W/RemoteInputConnectionImpl( 4572): getSurroundingText on inactive InputConnection
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@7ba5093
+I/ImeTracker( 4572): system_server:5d8ec344: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:47936c3: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:47936c3: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@c63cac8
+I/le_707012400067( 4572): Background concurrent mark compact GC freed 995KB AllocSpace bytes, 23(1436KB) LOS objects, 49% free, 2570KB/5141KB, paused 1.155ms,8.722ms total 59.038ms
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:677a99e2: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:677a99e2: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:c0f4705f: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:c0f4705f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:42391fa7: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:42391fa7: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W/WindowOnBackDispatcher( 4572): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@c63cac8
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:e102f3ff: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:e102f3ff: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:63ded527: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController( 4572): hide(ime(), fromIme=false)
+I/ImeTracker( 4572): com.salsabila.sipustaka_mobile_707012400067:63ded527: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/flutter ( 4572): 02:33 +1: (tearDownAll)
+I/flutter ( 4572): 02:34 +2: All tests passed!
+All tests passed.

@@ -1,0 +1,473 @@
+{
+  "screenshots": [
+    {
+      "screenshotName": "00-home-tamu"
+    },
+    {
+      "screenshotName": "01-form-registrasi"
+    },
+    {
+      "screenshotName": "02-registrasi-201"
+    },
+    {
+      "screenshotName": "03-email-duplikat-409"
+    },
+    {
+      "screenshotName": "04-login-gagal-401"
+    },
+    {
+      "screenshotName": "05-login-200"
+    },
+    {
+      "screenshotName": "06-tambah-tanpa-lampiran-201"
+    },
+    {
+      "screenshotName": "07-pratinjau-lampiran"
+    },
+    {
+      "screenshotName": "08-detail-upload-201"
+    },
+    {
+      "screenshotName": "09-file-terlalu-besar"
+    },
+    {
+      "screenshotName": "10-ubah-dan-ganti-file-200"
+    },
+    {
+      "screenshotName": "11-lampiran-endpoint-200"
+    },
+    {
+      "screenshotName": "12-hapus-lampiran-200"
+    },
+    {
+      "screenshotName": "13-dialog-hapus"
+    },
+    {
+      "screenshotName": "14-hapus-artikel-200"
+    },
+    {
+      "screenshotName": "15-hak-akses-andi"
+    },
+    {
+      "screenshotName": "16-forbidden-403"
+    },
+    {
+      "screenshotName": "17-sesi-token-dipulihkan"
+    },
+    {
+      "screenshotName": "18-validasi-422"
+    },
+    {
+      "screenshotName": "19-data-tidak-ada-404"
+    },
+    {
+      "screenshotName": "20-logout"
+    },
+    {
+      "screenshotName": "21-server-tidak-terhubung"
+    }
+  ],
+  "run_id": "1796080683891",
+  "email_budi": "budi.modul11.1796080683891@example.com",
+  "email_andi": "andi.modul11.1796080683891@example.com",
+  "http_records": [
+    {
+      "method": "GET",
+      "path": "/api/posts",
+      "status": 200,
+      "time_utc": "2026-11-30T23:18:33.365754Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/posts",
+      "status": 200,
+      "time_utc": "2026-11-30T23:18:34.232817Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 201,
+      "time_utc": "2026-11-30T23:18:53.771156Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 409,
+      "time_utc": "2026-11-30T23:19:00.807168Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 401,
+      "time_utc": "2026-11-30T23:19:10.169407Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "time_utc": "2026-11-30T23:19:17.922755Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/posts",
+      "status": 201,
+      "time_utc": "2026-11-30T23:19:25.706065Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/posts",
+      "status": 201,
+      "time_utc": "2026-11-30T23:19:33.847934Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/posts/12",
+      "status": 200,
+      "time_utc": "2026-11-30T23:19:48.298205Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/posts/12/file",
+      "status": 200,
+      "time_utc": "2026-11-30T23:19:51.099483Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/posts/12",
+      "status": 200,
+      "time_utc": "2026-11-30T23:19:55.363362Z"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/posts/12",
+      "status": 200,
+      "time_utc": "2026-11-30T23:19:59.595402Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "status": 200,
+      "time_utc": "2026-11-30T23:20:01.584230Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/register",
+      "status": 201,
+      "time_utc": "2026-11-30T23:20:02.426880Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "time_utc": "2026-11-30T23:20:03.430602Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/posts/11",
+      "status": 403,
+      "time_utc": "2026-11-30T23:20:06.854310Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/posts",
+      "status": 200,
+      "time_utc": "2026-11-30T23:20:09.131390Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "status": 200,
+      "time_utc": "2026-11-30T23:20:09.626339Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/posts",
+      "status": 422,
+      "time_utc": "2026-11-30T23:20:11.275800Z"
+    },
+    {
+      "method": "GET",
+      "path": "/api/posts/999999999",
+      "status": 404,
+      "time_utc": "2026-11-30T23:20:12.886159Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "status": 200,
+      "time_utc": "2026-11-30T23:20:14.506757Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "time_utc": "2026-11-30T23:20:19.546774Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/posts",
+      "status": 201,
+      "time_utc": "2026-11-30T23:20:20.265085Z"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "time_utc": "2026-11-30T23:20:21.144642Z"
+    }
+  ],
+  "evidence": [
+    {
+      "name": "00-home-tamu.png",
+      "description": "Daftar artikel dapat dibuka tanpa login",
+      "time_utc": "2026-11-30T23:18:40.471112Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/posts",
+        "status": 200,
+        "time_utc": "2026-11-30T23:18:34.232817Z"
+      }
+    },
+    {
+      "name": "01-form-registrasi.png",
+      "description": "Form registrasi akun Budi",
+      "time_utc": "2026-11-30T23:18:51.515303Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/posts",
+        "status": 200,
+        "time_utc": "2026-11-30T23:18:34.232817Z"
+      }
+    },
+    {
+      "name": "02-registrasi-201.png",
+      "description": "Registrasi berhasil dengan respons 201",
+      "time_utc": "2026-11-30T23:18:56.320638Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/register",
+        "status": 201,
+        "time_utc": "2026-11-30T23:18:53.771156Z"
+      }
+    },
+    {
+      "name": "03-email-duplikat-409.png",
+      "description": "Email yang sama ditolak dengan 409",
+      "time_utc": "2026-11-30T23:19:02.784604Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/register",
+        "status": 409,
+        "time_utc": "2026-11-30T23:19:00.807168Z"
+      }
+    },
+    {
+      "name": "04-login-gagal-401.png",
+      "description": "Password salah ditolak dengan 401",
+      "time_utc": "2026-11-30T23:19:12.995200Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/login",
+        "status": 401,
+        "time_utc": "2026-11-30T23:19:10.169407Z"
+      }
+    },
+    {
+      "name": "05-login-200.png",
+      "description": "Token tersimpan dan header menampilkan Budi",
+      "time_utc": "2026-11-30T23:19:20.336211Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/login",
+        "status": 200,
+        "time_utc": "2026-11-30T23:19:17.922755Z"
+      }
+    },
+    {
+      "name": "06-tambah-tanpa-lampiran-201.png",
+      "description": "Artikel tanpa lampiran berhasil ditambahkan",
+      "time_utc": "2026-11-30T23:19:27.363961Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/posts",
+        "status": 201,
+        "time_utc": "2026-11-30T23:19:25.706065Z"
+      }
+    },
+    {
+      "name": "07-pratinjau-lampiran.png",
+      "description": "Gambar fixture dipilih dan ditampilkan sebagai pratinjau",
+      "time_utc": "2026-11-30T23:19:32.584853Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/posts",
+        "status": 201,
+        "time_utc": "2026-11-30T23:19:25.706065Z"
+      }
+    },
+    {
+      "name": "08-detail-upload-201.png",
+      "description": "Lampiran tersimpan di Laravel dan tampil pada detail",
+      "time_utc": "2026-11-30T23:19:38.033337Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/posts",
+        "status": 201,
+        "time_utc": "2026-11-30T23:19:33.847934Z"
+      }
+    },
+    {
+      "name": "09-file-terlalu-besar.png",
+      "description": "File lebih dari 5 MB ditolak aplikasi sebelum request",
+      "time_utc": "2026-11-30T23:19:41.760335Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/posts",
+        "status": 201,
+        "time_utc": "2026-11-30T23:19:33.847934Z"
+      }
+    },
+    {
+      "name": "10-ubah-dan-ganti-file-200.png",
+      "description": "Judul serta file berubah melalui method spoofing PATCH",
+      "time_utc": "2026-11-30T23:19:50.471955Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/posts/12",
+        "status": 200,
+        "time_utc": "2026-11-30T23:19:48.298205Z"
+      }
+    },
+    {
+      "name": "11-lampiran-endpoint-200.png",
+      "description": "Lampiran tersedia dari GET posts id file dengan respons 200",
+      "time_utc": "2026-11-30T23:19:51.963439Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/posts/12/file",
+        "status": 200,
+        "time_utc": "2026-11-30T23:19:51.099483Z"
+      }
+    },
+    {
+      "name": "12-hapus-lampiran-200.png",
+      "description": "Lampiran dihapus dengan remove_file sama dengan 1",
+      "time_utc": "2026-11-30T23:19:56.923600Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/posts/12",
+        "status": 200,
+        "time_utc": "2026-11-30T23:19:55.363362Z"
+      }
+    },
+    {
+      "name": "13-dialog-hapus.png",
+      "description": "Dialog konfirmasi sebelum menghapus artikel",
+      "time_utc": "2026-11-30T23:19:58.607230Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/posts/12",
+        "status": 200,
+        "time_utc": "2026-11-30T23:19:55.363362Z"
+      }
+    },
+    {
+      "name": "14-hapus-artikel-200.png",
+      "description": "Artikel yang dihapus tidak lagi tampil di daftar",
+      "time_utc": "2026-11-30T23:20:01.028731Z",
+      "last_http": {
+        "method": "DELETE",
+        "path": "/api/posts/12",
+        "status": 200,
+        "time_utc": "2026-11-30T23:19:59.595402Z"
+      }
+    },
+    {
+      "name": "15-hak-akses-andi.png",
+      "description": "Andi membaca artikel Budi tanpa tombol ubah dan hapus",
+      "time_utc": "2026-11-30T23:20:06.128256Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/login",
+        "status": 200,
+        "time_utc": "2026-11-30T23:20:03.430602Z"
+      }
+    },
+    {
+      "name": "16-forbidden-403.png",
+      "description": "Laravel menolak perubahan artikel pengguna lain dengan 403",
+      "time_utc": "2026-11-30T23:20:07.957033Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/posts/11",
+        "status": 403,
+        "time_utc": "2026-11-30T23:20:06.854310Z"
+      }
+    },
+    {
+      "name": "17-sesi-token-dipulihkan.png",
+      "description": "Instansi aplikasi baru memulihkan token dan GET auth me 200",
+      "time_utc": "2026-11-30T23:20:10.569904Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/auth/me",
+        "status": 200,
+        "time_utc": "2026-11-30T23:20:09.626339Z"
+      }
+    },
+    {
+      "name": "18-validasi-422.png",
+      "description": "Validasi Laravel dikembalikan ke SnackBar melalui Cubit",
+      "time_utc": "2026-11-30T23:20:12.354209Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/posts",
+        "status": 422,
+        "time_utc": "2026-11-30T23:20:11.275800Z"
+      }
+    },
+    {
+      "name": "19-data-tidak-ada-404.png",
+      "description": "Artikel yang tidak ditemukan menghasilkan 404",
+      "time_utc": "2026-11-30T23:20:13.977235Z",
+      "last_http": {
+        "method": "GET",
+        "path": "/api/posts/999999999",
+        "status": 404,
+        "time_utc": "2026-11-30T23:20:12.886159Z"
+      }
+    },
+    {
+      "name": "20-logout.png",
+      "description": "Logout menghapus token dan mengembalikan header Tamu",
+      "time_utc": "2026-11-30T23:20:15.489596Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/logout",
+        "status": 200,
+        "time_utc": "2026-11-30T23:20:14.506757Z"
+      }
+    },
+    {
+      "name": "21-server-tidak-terhubung.png",
+      "description": "Server pada port uji 8999 tidak tersedia sehingga tombol Coba Lagi tampil",
+      "time_utc": "2026-11-30T23:20:18.677422Z",
+      "last_http": {
+        "method": "POST",
+        "path": "/api/auth/logout",
+        "status": 200,
+        "time_utc": "2026-11-30T23:20:14.506757Z"
+      }
+    }
+  ],
+  "api_base_url": "http://10.0.2.2:8000/api",
+  "retained_attachment_url": "http://10.0.2.2:8000/api/posts/13/file",
+  "prepared_persistence_email": "andi.modul11.1796080683891@example.com",
+  "limitations": [
+    "Native file picker selection is supplied by a test channel; actual files are read and uploaded to real Laravel.",
+    "Persistence is checked with a new MyApp and ApiService instance; process restart can be checked separately with release APK.",
+    "Offline uses a closed test port 8999 without stopping the active backend.",
+    "GET attachment is verified with an actual 200 response; external browser UI is not driven in this test."
+  ],
+  "repository_note": "Screenshot PNG files are retained separately; duplicate PNG byte arrays are omitted from this repository copy."
+}

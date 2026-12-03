@@ -1,0 +1,1 @@
+Bukti fungsional asli sebelum revisi warna pink, diambil 1 Desember 2026. Warna pada screenshot riwayat ini mengikuti APK awal. Bukti terbaru tema pink berasal dari rangkaian integrasi yang lulus dan 31 PNG pada direktori induk. Pemeriksaan penutupan proses dan server pada APK pink tidak diklaim diulang dengan sukses.

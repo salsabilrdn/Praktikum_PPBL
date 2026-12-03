@@ -1,0 +1,31 @@
+{
+  "time_utc": "2026-11-30T23:34:25.116325+00:00",
+  "stopped_verified_processes": [
+    {
+      "ProcessId": 24364,
+      "ParentProcessId": 31416,
+      "CommandLine": "\"C:\\xampp\\php\\php.exe\" artisan serve --host=0.0.0.0 --port=8000 --no-reload"
+    },
+    {
+      "ProcessId": 32432,
+      "ParentProcessId": 13932,
+      "CommandLine": "\"C:\\xampp\\php\\php.exe\" artisan serve --host=0.0.0.0 --port=8000 --no-reload"
+    },
+    {
+      "ProcessId": 32908,
+      "ParentProcessId": 18708,
+      "CommandLine": "C:\\xampp\\php\\php.exe  -S 0.0.0.0:8000 \"D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 10\\praktikum_laravel_707012400067\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Console/../resources/server.php\""
+    },
+    {
+      "ProcessId": 16048,
+      "ParentProcessId": 30188,
+      "CommandLine": "C:\\xampp\\php\\php.exe  -S 0.0.0.0:8000 \"D:\\Kuliah\\Semester 5\\Pemprograman Perangkat Bergerak Lanjut\\Praktikum\\Pekan 10\\praktikum_laravel_707012400067\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Console/../resources/server.php\""
+    }
+  ],
+  "restarted_artisan_pid": 10176,
+  "mode": "production release AOT",
+  "screenshots": {
+    "native-server-mati.png": "cea29504c9e0c1e5d6f07043a25d39823d1343897156a36a7aab5a4ec4670320",
+    "native-server-pulih.png": "f73ee27be20b03dc495ee1672e9ee23844d9e12797deee8df2fcef42d46fbde7"
+  }
+}

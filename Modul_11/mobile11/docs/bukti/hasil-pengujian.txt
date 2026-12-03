@@ -1,0 +1,230 @@
+Installing C:\Users\Sabil\Documents\ChatGPT\PPBL\tmp\modul11\apk\mobile11-integration-final.apk...        56.3s
+D/FlutterRenderer( 3016): Width is zero. 0,0
+D/CompatChangeReporter( 3016): Compat change id reported: 377864165; UID 10217; state: ENABLED
+W/HWUI    ( 3016): Unknown dataspace 0
+I/WindowExtensionsImpl( 3016): Initializing Window Extensions, vendor API level=9, activity embedding enabled=true
+D/ProfileInstaller( 3016): Installing profile for id.ac.telkom.ppbl.mobile11
+D/FlutterRenderer( 3016): Width is zero. 0,0
+D/FlutterJNI( 3016): Sending viewport metrics to the engine.
+I/Choreographer( 3016): Skipped 206 frames!  The application may be doing too much work on its main thread.
+D/WindowLayoutComponentImpl( 3016): Register WindowLayoutInfoListener on Context=id.ac.telkom.ppbl.mobile11.MainActivity@2821c58, of which baseContext=android.app.ContextImpl@728a604
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:49727/KqcBtThtRHE=/
+I/m.ppbl.mobile11( 3016): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+VMServiceFlutterDriver: Isolate found with number: 7971214011567895
+I/Choreographer( 3016): Skipped 102 frames!  The application may be doing too much work on its main thread.
+D/FlutterJNI( 3016): Sending viewport metrics to the engine.
+VMServiceFlutterDriver: Isolate 7971214011567895 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/Choreographer( 3016): Skipped 86 frames!  The application may be doing too much work on its main thread.
+I/flutter ( 3016): 00:00 +0: Blog Post materi dosen pengujian integrasi Laravel
+VMServiceFlutterDriver: Connected to Flutter application.
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+I/m.ppbl.mobile11( 3016): Background concurrent mark compact GC freed 1818KB AllocSpace bytes, 4(112KB) LOS objects, 49% free, 2408KB/4816KB, paused 2.599ms,584.918ms total 3.703s
+I/Choreographer( 3016): Skipped 683 frames!  The application may be doing too much work on its main thread.
+W/m.ppbl.mobile11( 3016): Verification of java.util.Collection kotlin.collections.builders.MapBuilder.getValues() took 145.655ms (130.45 bytecodes/s) (0B arena alloc)
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:ee0b480a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:ee0b480a: onFailed at PHASE_CLIENT_VIEW_SERVED
+D/CompatChangeReporter( 3016): Compat change id reported: 395521150; UID 10217; state: ENABLED
+W/m.ppbl.mobile11( 3016): Verification of io.flutter.embedding.android.FlutterView dev.flutter.plugins.integration_test.FlutterDeviceScreenshot.getFlutterView(android.app.Activity) took 409.728ms (68.34 bytecodes/s) (0B arena alloc)
+I/flutter ( 3016): EVIDENCE 00-home-tamu Daftar artikel dapat dibuka tanpa login
+I/m.ppbl.mobile11( 3016): AssetManager2(0x727edf9d0358) locale list changing from [] to [en-US]
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:c02ecd12: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:c02ecd12: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F....ID 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:9c351aee: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:9c351aee: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F....ID 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:d4423d67: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:d4423d67: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:8ed17b2b: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:8ed17b2b: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:fbb60dec: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:fbb60dec: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:779335b5: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:779335b5: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:efc1e43b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:efc1e43b: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:e70c6193: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:e70c6193: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:55b8f270: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:55b8f270: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 01-form-registrasi Form registrasi akun Budi
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:902ced0a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:902ced0a: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 02-registrasi-201 Registrasi berhasil dengan respons 201
+I/m.ppbl.mobile11( 3016): Background concurrent mark compact GC freed 923KB AllocSpace bytes, 22(1376KB) LOS objects, 49% free, 2494KB/4989KB, paused 1.470ms,19.783ms total 322.715ms
+I/m.ppbl.mobile11( 3016): AssetManager2(0x727edf9dc838) locale list changing from [] to [en-US]
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f67c454b: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f67c454b: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:9103ebaa: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:9103ebaa: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:c94191f9: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:c94191f9: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:788771a2: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:788771a2: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:875d9144: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:875d9144: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:9681ebf4: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:9681ebf4: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f735b4d5: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f735b4d5: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:6c727aad: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:6c727aad: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:da8f3e89: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:da8f3e89: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 03-email-duplikat-409 Email yang sama ditolak dengan 409
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:3eaed92: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:3eaed92: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:331c87dd: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:331c87dd: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:2be1154f: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:2be1154f: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:eaeb4acb: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:eaeb4acb: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:e910b36: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:e910b36: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:67c812a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:67c812a: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:ecf3a44b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:ecf3a44b: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 04-login-gagal-401 Password salah ditolak dengan 401
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:8aad3dea: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:8aad3dea: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:7cc6ffce: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:7cc6ffce: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:35392a3b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:35392a3b: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:7fcc564a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:7fcc564a: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/WindowOnBackDispatcher( 3016): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@5d5a1df
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:c4493fd9: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:c4493fd9: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 05-login-200 Token tersimpan dan header menampilkan Budi
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:22699b0f: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:22699b0f: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:4084ab19: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:4084ab19: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/m.ppbl.mobile11( 3016): Background concurrent mark compact GC freed 960KB AllocSpace bytes, 22(1424KB) LOS objects, 49% free, 2538KB/5077KB, paused 6.627ms,16.586ms total 176.902ms
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:60a10cf3: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:60a10cf3: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:448ecf4: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:448ecf4: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:488b2e45: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:488b2e45: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:a2a61105: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:a2a61105: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/WindowOnBackDispatcher( 3016): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@5d5a1df
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:233a93f2: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:233a93f2: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 06-tambah-tanpa-lampiran-201 Artikel tanpa lampiran berhasil ditambahkan
+I/m.ppbl.mobile11( 3016): AssetManager2(0x727edf9ef758) locale list changing from [] to [en-US]
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:8a7fa4e0: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:8a7fa4e0: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:a2405ae2: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:a2405ae2: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f7c7e21: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f7c7e21: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:adc5bb69: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:adc5bb69: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:1f03470c: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:1f03470c: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f927da2e: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f927da2e: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f410c671: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f410c671: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 07-pratinjau-lampiran Gambar fixture dipilih dan ditampilkan sebagai pratinjau
+W/WindowOnBackDispatcher( 3016): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@5d5a1df
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:b690604d: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:b690604d: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 08-detail-upload-201 Lampiran tersimpan di Laravel dan tampil pada detail
+W/WindowOnBackDispatcher( 3016): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@5d5a1df
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:fc08952f: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:fc08952f: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 09-file-terlalu-besar File lebih dari 5 MB ditolak aplikasi sebelum request
+W/WindowOnBackDispatcher( 3016): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@5d5a1df
+I/m.ppbl.mobile11( 3016): Background concurrent mark compact GC freed 911KB AllocSpace bytes, 26(1528KB) LOS objects, 49% free, 2510KB/5021KB, paused 1.318ms,2.302ms total 276.902ms
+I/m.ppbl.mobile11( 3016): AssetManager2(0x727edf9ff798) locale list changing from [] to [en-US]
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:5c10de7f: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:5c10de7f: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:5fb2f1a1: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:5fb2f1a1: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:7969a95b: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:7969a95b: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:1fc1b64d: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:1fc1b64d: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 3016): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{e55a919 VFE...... .F...... 0,0-480,960 #1} is not served.
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:1a03d968: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:1a03d968: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:ee1d2e21: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:ee1d2e21: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f5c699b3: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f5c699b3: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 10-ubah-dan-ganti-file-200 Judul serta file berubah melalui method spoofing PATCH
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:9bd9872d: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:9bd9872d: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 11-lampiran-endpoint-200 Lampiran tersedia dari GET posts id file dengan respons 200
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:66e76ad2: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:66e76ad2: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 12-hapus-lampiran-200 Lampiran dihapus dengan remove_file sama dengan 1
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:4bad4e76: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:4bad4e76: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 13-dialog-hapus Dialog konfirmasi sebelum menghapus artikel
+I/m.ppbl.mobile11( 3016): Background concurrent mark compact GC freed 722KB AllocSpace bytes, 26(1672KB) LOS objects, 49% free, 2542KB/5085KB, paused 1.247ms,6.711ms total 76.187ms
+W/WindowOnBackDispatcher( 3016): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@5d5a1df
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:2f8e8a12: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:2f8e8a12: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 14-hapus-artikel-200 Artikel yang dihapus tidak lagi tampil di daftar
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:c15eebff: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:c15eebff: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 15-hak-akses-andi Andi membaca artikel Budi tanpa tombol ubah dan hapus
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:3258fd55: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:3258fd55: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 16-forbidden-403 Laravel menolak perubahan artikel pengguna lain dengan 403
+W/WindowOnBackDispatcher( 3016): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@5d5a1df
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f8b11262: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:f8b11262: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 17-sesi-token-dipulihkan Instansi aplikasi baru memulihkan token dan GET auth me 200
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:8d2a0978: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:8d2a0978: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 18-validasi-422 Validasi Laravel dikembalikan ke SnackBar melalui Cubit
+I/m.ppbl.mobile11( 3016): Background concurrent mark compact GC freed 489KB AllocSpace bytes, 35(2212KB) LOS objects, 49% free, 2718KB/5437KB, paused 6.268ms,2.356ms total 80.490ms
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:1c6c603: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:1c6c603: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 19-data-tidak-ada-404 Artikel yang tidak ditemukan menghasilkan 404
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:3680adad: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:3680adad: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 20-logout Logout menghapus token dan mengembalikan header Tamu
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:10435897: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+I/ImeTracker( 3016): id.ac.telkom.ppbl.mobile11:10435897: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 3016): EVIDENCE 21-server-tidak-terhubung Server pada port uji 8999 tidak tersedia sehingga tombol Coba Lagi tampil
+I/flutter ( 3016): 02:17 +1: (tearDownAll)
+I/flutter ( 3016): 02:17 +2: All tests passed!
+All tests passed.
