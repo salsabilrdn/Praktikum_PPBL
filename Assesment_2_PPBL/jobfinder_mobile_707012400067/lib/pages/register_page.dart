@@ -1,0 +1,9 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import '../cubits/auth_cubit.dart';
+class RegisterPage extends StatefulWidget{const RegisterPage({super.key});@override State<RegisterPage> createState()=>_RegisterPageState();}
+class _RegisterPageState extends State<RegisterPage>{
+  final name=TextEditingController(),email=TextEditingController(),password=TextEditingController(),confirm=TextEditingController();
+  @override void dispose(){for(final c in [name,email,password,confirm]){c.dispose();}super.dispose();}
+  @override Widget build(BuildContext context){final auth=context.watch<AuthCubit>().state;return BlocListener<AuthCubit,AuthState>(listenWhen:(p,c)=>p.user==null && c.user!=null,listener:(context,state){if(ModalRoute.of(context)?.isCurrent??false)Navigator.pop(context);},child:Scaffold(appBar:AppBar(title:const Text('Registrasi Pelamar')),body:ListView(padding:const EdgeInsets.all(24),children:[TextField(controller:name,decoration:const InputDecoration(labelText:'Nama lengkap')),const SizedBox(height:12),TextField(controller:email,keyboardType:TextInputType.emailAddress,decoration:const InputDecoration(labelText:'Email')),const SizedBox(height:12),TextField(controller:password,obscureText:true,decoration:const InputDecoration(labelText:'Password')),const SizedBox(height:12),TextField(controller:confirm,obscureText:true,decoration:const InputDecoration(labelText:'Konfirmasi password')),const SizedBox(height:20),FilledButton(onPressed:auth.loading?null:()=>context.read<AuthCubit>().register(name.text.trim(),email.text.trim(),password.text,confirm.text),child:auth.loading?const CircularProgressIndicator():const Text('Daftar')),if(auth.error && auth.message!=null)Text(auth.message!,style:TextStyle(color:Theme.of(context).colorScheme.error))])));}
+}
